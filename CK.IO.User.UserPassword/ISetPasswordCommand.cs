@@ -12,7 +12,7 @@ namespace CK.IO.User.UserPassword;
 /// login), so that a session or a calling party at Normal level cannot take over the account.
 /// </para>
 /// </summary>
-public interface ISetPasswordCommand : ICommand<ICrisBasicCommandResult>, ICommandCurrentCulture, ICommandAuthCritical
+public partial interface ISetPasswordCommand : ICommand<ICrisBasicCommandResult>, ICommandCurrentCulture, ICommandAuthCritical
 {
     /// <summary>
     /// Gets or sets the target user identifier. Must match the authenticated <c>ActorId</c>.

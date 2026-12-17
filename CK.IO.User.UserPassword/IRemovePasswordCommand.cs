@@ -12,6 +12,6 @@ namespace CK.IO.User.UserPassword;
 /// no other way to log in (no other row in <c>CK.vUserAuthProvider</c>).
 /// </para>
 /// </summary>
-public interface IRemovePasswordCommand : ICommand<ICrisBasicCommandResult>, ICommandCurrentCulture, ICommandAuthCritical, ICommandAuthImpersonation
+public partial interface IRemovePasswordCommand : ICommand<ICrisBasicCommandResult>, ICommandCurrentCulture, ICommandAuthCritical, ICommandAuthImpersonation
 {
 }
