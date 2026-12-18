@@ -13,7 +13,7 @@ namespace CK.IO.User.UserPassword;
 /// command (an incoming validator of its own).
 /// </para>
 /// </summary>
-public interface IAddPasswordCommand : ICommand<ICrisBasicCommandResult>, ICommandCurrentCulture, ICommandAuthCritical, ICommandAuthImpersonation
+public partial interface IAddPasswordCommand : ICommand<ICrisBasicCommandResult>, ICommandCurrentCulture, ICommandAuthCritical, ICommandAuthImpersonation
 {
     /// <summary>
     /// Gets or sets the password to add.

@@ -3,7 +3,7 @@ namespace CK.IO.User.UserPassword.Reset;
 /// <summary>
 /// Extends <see cref="Actor.IUserProfile"/> with the temporary password state.
 /// </summary>
-public interface IUserProfile : Actor.IUserProfile
+public partial interface IUserProfile : Actor.IUserProfile
 {
     /// <summary>
     /// Gets or sets whether the current password is a temporary one: the user must

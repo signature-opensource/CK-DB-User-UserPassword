@@ -13,7 +13,7 @@ namespace CK.IO.User.UserPassword;
 /// <see cref="ICommandAuthCritical">Critical</see> level (a recent login), never reachable by a calling party alone.
 /// </para>
 /// </summary>
-public interface ICreateOrUpdatePasswordCommand : ICommand<ICrisBasicCommandResult>, ICommandCurrentCulture, ICommandAuthCritical
+public partial interface ICreateOrUpdatePasswordCommand : ICommand<ICrisBasicCommandResult>, ICommandCurrentCulture, ICommandAuthCritical
 {
     /// <summary>
     /// Gets or sets the target user identifier.

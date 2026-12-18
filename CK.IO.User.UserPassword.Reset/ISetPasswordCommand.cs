@@ -4,7 +4,7 @@ namespace CK.IO.User.UserPassword.Reset;
 /// Extends <see cref="UserPassword.ISetPasswordCommand"/> with the ability to flag the
 /// new password as a temporary one.
 /// </summary>
-public interface ISetPasswordCommand : UserPassword.ISetPasswordCommand
+public partial interface ISetPasswordCommand : UserPassword.ISetPasswordCommand
 {
     /// <summary>
     /// Gets or sets whether the password being set is a temporary one.
